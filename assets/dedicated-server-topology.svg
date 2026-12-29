@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 430" width="1280" height="430" role="img" aria-label="24/7 Dedicated Quotex Server Execution Flow">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="100%" stop-color="#0a1428"/>
+    </linearGradient>
+    <linearGradient id="serverGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#081524" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="g3" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="430" rx="22" fill="url(#bg3)"/>
+  <rect x="1" y="1" width="1278" height="428" rx="21" fill="none" stroke="#10b981" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <text x="44" y="46" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#10b981" letter-spacing="2">UNINTERRUPTED AUTONOMOUS OPERATION</text>
+  <text x="44" y="74" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff">24/7 Dedicated Quotex Server Architecture</text>
+  <text x="44" y="98" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#94a3b8">Set your Stop Loss, Profit Target &amp; Risk Rules once — lock your phone or shut down your PC while trading continues 24/7.</text>
+
+  <!-- Step 1: User Devices (Offline/Locked OK) -->
+  <rect x="44" y="136" width="300" height="236" rx="18" fill="#0b1222" stroke="#64748b" stroke-opacity="0.45" stroke-dasharray="6 4"/>
+  <rect x="64" y="156" width="142" height="24" rx="12" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b" stroke-opacity="0.45"/>
+  <text x="135" y="172" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#fbbf24">CAN BE OFFLINE / LOCKED</text>
+  <text x="64" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#f8fafc">Your PC or Smartphone</text>
+  <text x="64" y="238" font-family="Consolas, monospace" font-size="12" fill="#94a3b8">1. Set Stop Loss &amp; Take Profit</text>
+  <text x="64" y="262" font-family="Consolas, monospace" font-size="12" fill="#94a3b8">2. Pick Stake &amp; Recovery Mode</text>
+  <text x="64" y="286" font-family="Consolas, monospace" font-size="12" fill="#94a3b8">3. Press START on Control Panel</text>
+  <rect x="64" y="310" width="260" height="42" rx="10" fill="#060a14" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="194" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#fbbf24">💤 Safe to Power Off / Disconnect</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M 346 254 L 424 254" fill="none" stroke="#22d3ee" stroke-width="2.5" marker-end="url(#aC)"/>
+  <text x="385" y="242" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#22d3ee">RULES SYNC</text>
+
+  <!-- Step 2: Dedicated Quotex Server (Center Hero) -->
+  <rect x="432" y="126" width="424" height="256" rx="20" fill="url(#serverGlow)" stroke="#10b981" stroke-width="2" filter="url(#g3)"/>
+  <circle cx="460" cy="158" r="5" fill="#10b981"/>
+  <text x="474" y="163" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#10b981" letter-spacing="1.2">DEDICATED QUOTEX SERVER · ACTIVE 24/7</text>
+  <text x="456" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="800" fill="#ffffff">Persistent Quotex Browser Node</text>
+
+  <rect x="456" y="214" width="376" height="36" rx="10" fill="#06121b" stroke="#10b981" stroke-opacity="0.35"/>
+  <text x="472" y="237" font-family="Consolas, monospace" font-size="11.5" fill="#e2e8f0">✓ 24/7 Uninterrupted Quotex Session Maintenance</text>
+
+  <rect x="456" y="258" width="376" height="36" rx="10" fill="#06121b" stroke="#22d3ee" stroke-opacity="0.35"/>
+  <text x="472" y="281" font-family="Consolas, monospace" font-size="11.5" fill="#e2e8f0">✓ Sub-Second ADX M5 Auto-Execution &amp; MTG-1</text>
+
+  <rect x="456" y="302" width="376" height="36" rx="10" fill="#06121b" stroke="#a855f7" stroke-opacity="0.35"/>
+  <text x="472" y="325" font-family="Consolas, monospace" font-size="11.5" fill="#e2e8f0">✓ Auto-Stop at Daily Profit Target / Stop Loss</text>
+
+  <text x="644" y="366" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#10b981">ZERO LOCAL DEPENDENCY · 99.9% UPTIME</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M 858 254 L 936 254" fill="none" stroke="#10b981" stroke-width="2.5" marker-end="url(#aG)"/>
+  <text x="897" y="242" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#10b981">M5 TRADES</text>
+
+  <!-- Step 3: Quotex Account & Live Journal -->
+  <rect x="944" y="136" width="292" height="236" rx="18" fill="#0b1428" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1.4"/>
+  <rect x="964" y="156" width="132" height="24" rx="12" fill="#22d3ee" fill-opacity="0.16" stroke="#22d3ee" stroke-opacity="0.45"/>
+  <text x="1030" y="172" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#22d3ee">REAL OR DEMO MODE</text>
+  <text x="964" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Quotex Live Execution</text>
+  <text x="964" y="238" font-family="Consolas, monospace" font-size="12" fill="#cbd5e1">• Exact M5 Candle Open Entry</text>
+  <text x="964" y="262" font-family="Consolas, monospace" font-size="12" fill="#cbd5e1">• Real-Time Balance Tracking</text>
+  <text x="964" y="286" font-family="Consolas, monospace" font-size="12" fill="#cbd5e1">• Verified Broker Grading</text>
+  <rect x="964" y="310" width="252" height="42" rx="10" fill="#06161d" stroke="#10b981" stroke-opacity="0.4"/>
+  <text x="1090" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#10b981">📊 Synced to Your Trade Journal</text>
+
+  <text x="44" y="408" font-family="Consolas, monospace" font-size="11" fill="#64748b">DEDICATED QUOTEX SERVER PROVISIONING · AVAILABLE EXCLUSIVELY VIA CB TRADERS BD (@YouKnowWho_am)</text>
+</svg>

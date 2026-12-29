@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="ADX M5 Liquid Glass Command Terminal Preview">
+  <defs>
+    <linearGradient id="uiBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060a14"/>
+      <stop offset="55%" stop-color="#0a1224"/>
+      <stop offset="100%" stop-color="#060b16"/>
+    </linearGradient>
+    <radialGradient id="topAura" cx="50%" cy="0%" r="60%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardSurface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.075"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="callGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="eqFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer Window Frame -->
+  <rect width="1280" height="720" rx="24" fill="url(#uiBg)"/>
+  <rect width="1280" height="720" rx="24" fill="url(#topAura)"/>
+  <rect x="1" y="1" width="1278" height="718" rx="23" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <!-- Browser / App Chrome Bar -->
+  <rect x="0" y="0" width="1280" height="46" rx="24" fill="#0b1326" fill-opacity="0.9"/>
+  <rect x="0" y="24" width="1280" height="22" fill="#0b1326" fill-opacity="0.9"/>
+  <line x1="0" y1="46" x2="1280" y2="46" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="26" cy="23" r="5.5" fill="#f43f5e" fill-opacity="0.8"/>
+  <circle cx="46" cy="23" r="5.5" fill="#f59e0b" fill-opacity="0.8"/>
+  <circle cx="66" cy="23" r="5.5" fill="#10b981" fill-opacity="0.8"/>
+  <rect x="440" y="10" width="400" height="26" rx="13" fill="#060b16" stroke="#ffffff" stroke-opacity="0.09"/>
+  <text x="640" y="27" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" fill="#94a3b8">🔒 ADX M5 Autonomous Terminal · CB Traders BD</text>
+  <rect x="1082" y="11" width="174" height="24" rx="12" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.4"/>
+  <circle cx="1098" cy="23" r="4" fill="#10b981" filter="url(#softGlow)"/>
+  <text x="1110" y="27" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#10b981">SERVER ONLINE · 24/7</text>
+
+  <!-- Floating Glass Sidebar -->
+  <rect x="20" y="64" width="212" height="636" rx="20" fill="url(#cardSurface)" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="42" y="104" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#ffffff">⚡ ADX M5</text>
+  <text x="42" y="122" font-family="Consolas, monospace" font-size="10.5" fill="#22d3ee">LIQUID GLASS PANEL</text>
+
+  <!-- Nav Items -->
+  <rect x="34" y="148" width="184" height="40" rx="12" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.4"/>
+  <text x="54" y="173" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#22d3ee">◈  Auto Trade Control</text>
+
+  <text x="54" y="218" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#94a3b8">◎  Live Signal Feed</text>
+  <text x="54" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#94a3b8">▤  Trade Journal</text>
+  <text x="54" y="298" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#94a3b8">◷  Verified Stats</text>
+  <text x="54" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#94a3b8">⚿  Signal API v1</text>
+  <text x="54" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#94a3b8">⚙  Risk Settings</text>
+
+  <!-- Sidebar Dedicated Server Card -->
+  <rect x="34" y="536" width="184" height="146" rx="14" fill="#071521" stroke="#10b981" stroke-opacity="0.4"/>
+  <circle cx="52" cy="558" r="4" fill="#10b981" filter="url(#softGlow)"/>
+  <text x="64" y="562" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#10b981">DEDICATED SERVER</text>
+  <text x="48" y="586" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">Quotex Browser Active</text>
+  <text x="48" y="605" font-family="Consolas, monospace" font-size="10.5" fill="#94a3b8">Session: Protected</text>
+  <text x="48" y="623" font-family="Consolas, monospace" font-size="10.5" fill="#94a3b8">Offline Guard: ON</text>
+  <rect x="48" y="640" width="156" height="28" rx="8" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.4"/>
+  <text x="126" y="658" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#10b981">AUTO-TRADING LIVE</text>
+
+  <!-- Main Content: Left Column (Auto-Trade Engine + Live Chart) -->
+  <!-- Card 1: Auto-Trade Run & Equity Control -->
+  <rect x="252" y="64" width="604" height="286" rx="20" fill="url(#cardSurface)" stroke="#10b981" stroke-opacity="0.32" stroke-width="1.3"/>
+  <text x="276" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Auto Trade is Running</text>
+  <rect x="466" y="78" width="112" height="24" rx="12" fill="#a855f7" fill-opacity="0.2" stroke="#a855f7" stroke-opacity="0.45"/>
+  <text x="522" y="94" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#d8b4fe">DEDICATED 24/7</text>
+  <text x="276" y="117" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Automatically executing M5 strategy signals with active SL / TP &amp; Recovery rules</text>
+
+  <!-- 4 Stat Tiles -->
+  <g transform="translate(276, 134)">
+    <rect x="0" y="0" width="132" height="58" rx="12" fill="#070d1c" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="12" y="20" font-family="Consolas, monospace" font-size="9.5" fill="#64748b">SESSION PNL</text>
+    <text x="12" y="44" font-family="Consolas, monospace" font-size="18" font-weight="700" fill="#10b981">+$482.50</text>
+
+    <rect x="142" y="0" width="132" height="58" rx="12" fill="#070d1c" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="154" y="20" font-family="Consolas, monospace" font-size="9.5" fill="#64748b">SIGNALS W / L</text>
+    <text x="154" y="44" font-family="Consolas, monospace" font-size="18" font-weight="700" fill="#f8fafc">14 / 1</text>
+
+    <rect x="284" y="0" width="132" height="58" rx="12" fill="#070d1c" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="296" y="20" font-family="Consolas, monospace" font-size="9.5" fill="#64748b">RECOVERY MODE</text>
+    <text x="296" y="44" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#22d3ee">MODERATE</text>
+
+    <rect x="426" y="0" width="130" height="58" rx="12" fill="#070d1c" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="438" y="20" font-family="Consolas, monospace" font-size="9.5" fill="#64748b">MAX STREAK</text>
+    <text x="438" y="44" font-family="Consolas, monospace" font-size="18" font-weight="700" fill="#f8fafc">0 / 3</text>
+  </g>
+
+  <!-- Equity Sparkline -->
+  <rect x="276" y="204" width="556" height="72" rx="12" fill="#060b16" stroke="#ffffff" stroke-opacity="0.07"/>
+  <text x="290" y="222" font-family="Consolas, monospace" font-size="10.5" fill="#64748b">BALANCE EQUITY CURVE</text>
+  <text x="816" y="222" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#10b981">$1,000.00 → $1,482.50</text>
+  <path d="M 290 264 L 345 258 L 395 252 L 450 256 L 505 245 L 560 242 L 620 236 L 685 232 L 750 228 L 816 226 L 816 270 L 290 270 Z" fill="url(#eqFill)"/>
+  <path d="M 290 264 L 345 258 L 395 252 L 450 256 L 505 245 L 560 242 L 620 236 L 685 232 L 750 228 L 816 226" fill="none" stroke="#10b981" stroke-width="2.2"/>
+
+  <!-- Profit Target & Stop Loss Progress Bars -->
+  <text x="276" y="298" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#94a3b8">Profit Target</text>
+  <text x="540" y="298" text-anchor="end" font-family="Consolas, monospace" font-size="11.5" fill="#10b981">+$482 / $500</text>
+  <rect x="276" y="306" width="264" height="8" rx="4" fill="#0f172a"/>
+  <rect x="276" y="306" width="246" height="8" rx="4" fill="#10b981"/>
+
+  <text x="568" y="298" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#94a3b8">Stop Loss Guard</text>
+  <text x="832" y="298" text-anchor="end" font-family="Consolas, monospace" font-size="11.5" fill="#f43f5e">$0 / -$150</text>
+  <rect x="568" y="306" width="264" height="8" rx="4" fill="#0f172a"/>
+  <rect x="568" y="306" width="12" height="8" rx="4" fill="#f43f5e"/>
+
+  <!-- Card 2: Sanitized Live M5 Chart -->
+  <rect x="252" y="368" width="604" height="332" rx="20" fill="url(#cardSurface)" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="276" y="400" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">EUR/CHF OTC</text>
+  <text x="404" y="400" font-family="Consolas, monospace" font-size="11.5" fill="#10b981">● LIVE FEED · 93% PAYOUT · M5</text>
+  <rect x="688" y="382" width="144" height="24" rx="8" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.35"/>
+  <text x="760" y="398" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#22d3ee">CONFIRMED CANDLES</text>
+
+  <!-- Stylized Candlesticks (Zero Indicator Formulas Revealed) -->
+  <rect x="276" y="420" width="556" height="258" rx="14" fill="#050914" stroke="#ffffff" stroke-opacity="0.06"/>
+  <line x1="276" y1="485" x2="832" y2="485" stroke="#ffffff" stroke-opacity="0.05"/>
+  <line x1="276" y1="550" x2="832" y2="550" stroke="#ffffff" stroke-opacity="0.05"/>
+  <line x1="276" y1="615" x2="832" y2="615" stroke="#ffffff" stroke-opacity="0.05"/>
+
+  <!-- Candles -->
+  <g stroke-width="2">
+    <line x1="316" y1="590" x2="316" y2="640" stroke="#f43f5e"/><rect x="309" y="600" width="14" height="28" rx="2" fill="#f43f5e"/>
+    <line x1="348" y1="575" x2="348" y2="626" stroke="#10b981"/><rect x="341" y="586" width="14" height="26" rx="2" fill="#10b981"/>
+    <line x1="380" y1="560" x2="380" y2="610" stroke="#10b981"/><rect x="373" y="570" width="14" height="24" rx="2" fill="#10b981"/>
+    <line x1="412" y1="568" x2="412" y2="614" stroke="#f43f5e"/><rect x="405" y="578" width="14" height="22" rx="2" fill="#f43f5e"/>
+    <line x1="444" y1="546" x2="444" y2="598" stroke="#10b981"/><rect x="437" y="556" width="14" height="28" rx="2" fill="#10b981"/>
+    <line x1="476" y1="538" x2="476" y2="586" stroke="#10b981"/><rect x="469" y="548" width="14" height="22" rx="2" fill="#10b981"/>
+    <line x1="508" y1="544" x2="508" y2="592" stroke="#f43f5e"/><rect x="501" y="556" width="14" height="24" rx="2" fill="#f43f5e"/>
+    <line x1="540" y1="552" x2="540" y2="604" stroke="#f43f5e"/><rect x="533" y="564" width="14" height="24" rx="2" fill="#f43f5e"/>
+    <line x1="572" y1="530" x2="572" y2="586" stroke="#10b981"/><rect x="565" y="542" width="14" height="30" rx="2" fill="#10b981"/>
+    <line x1="604" y1="510" x2="604" y2="564" stroke="#10b981"/><rect x="597" y="520" width="14" height="30" rx="2" fill="#10b981"/>
+    <line x1="636" y1="490" x2="636" y2="544" stroke="#10b981"/><rect x="629" y="500" width="14" height="28" rx="2" fill="#10b981"/>
+    <line x1="668" y1="498" x2="668" y2="538" stroke="#f43f5e"/><rect x="661" y="506" width="14" height="18" rx="2" fill="#f43f5e"/>
+    <line x1="700" y1="462" x2="700" y2="520" stroke="#10b981"/><rect x="693" y="472" width="14" height="34" rx="2" fill="#10b981"/>
+    <line x1="732" y1="444" x2="732" y2="494" stroke="#10b981"/><rect x="725" y="454" width="14" height="26" rx="2" fill="#10b981"/>
+  </g>
+
+  <!-- Entry Marker Line -->
+  <line x1="276" y1="520" x2="832" y2="520" stroke="#22d3ee" stroke-width="1.2" stroke-dasharray="5 5"/>
+  <rect x="614" y="446" width="154" height="26" rx="8" fill="#10b981" fill-opacity="0.22" stroke="#10b981"/>
+  <text x="691" y="463" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#10b981">▲ M5 ENTRY · CONFIRMED</text>
+
+  <!-- Right Column: Live Signal Card + Manual Copy -->
+  <rect x="876" y="64" width="384" height="636" rx="20" fill="url(#cardSurface)" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.3"/>
+  <text x="900" y="98" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">EUR/CHF OTC</text>
+  <rect x="1166" y="79" width="70" height="26" rx="13" fill="#10b981" fill-opacity="0.18" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="1201" y="96" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#10b981">93%</text>
+  <text x="900" y="118" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">OTC MARKET · M5 · AUTO &amp; MANUAL</text>
+
+  <!-- Big CALL Direction Banner + Countdown Ring -->
+  <rect x="900" y="138" width="212" height="94" rx="16" fill="url(#callGrad)"/>
+  <text x="922" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="800" fill="#ffffff">▲ CALL</text>
+  <text x="922" y="200" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#d1fae5">Higher · 5m Expiry</text>
+  <text x="922" y="218" font-family="Consolas, monospace" font-size="10.5" fill="#a7f3d0">QUEUED FOR AUTO EXEC</text>
+
+  <!-- Countdown Ring -->
+  <circle cx="1180" cy="185" r="44" fill="#070e1d" stroke="#1e293b" stroke-width="6"/>
+  <circle cx="1180" cy="185" r="44" fill="none" stroke="#22d3ee" stroke-width="6" stroke-dasharray="210 70" stroke-linecap="round" filter="url(#softGlow)"/>
+  <text x="1180" y="175" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" fill="#94a3b8">ENTRY IN</text>
+  <text x="1180" y="198" text-anchor="middle" font-family="Consolas, monospace" font-size="20" font-weight="700" fill="#ffffff">00:28</text>
+
+  <!-- Timing Grid -->
+  <g transform="translate(900, 250)">
+    <rect x="0" y="0" width="162" height="64" rx="12" fill="#070d1c" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="14" y="22" font-family="Consolas, monospace" font-size="10" fill="#64748b">ENTRY TIME</text>
+    <text x="14" y="45" font-family="Consolas, monospace" font-size="18" font-weight="700" fill="#f8fafc">12:15:00</text>
+
+    <rect x="174" y="0" width="162" height="64" rx="12" fill="#070d1c" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="188" y="22" font-family="Consolas, monospace" font-size="10" fill="#64748b">EXPIRY</text>
+    <text x="188" y="45" font-family="Consolas, monospace" font-size="18" font-weight="700" fill="#22d3ee">M5 (5m)</text>
+
+    <rect x="0" y="74" width="162" height="64" rx="12" fill="#070d1c" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="14" y="96" font-family="Consolas, monospace" font-size="10" fill="#64748b">MTG-1 STEP</text>
+    <text x="14" y="119" font-family="Consolas, monospace" font-size="18" font-weight="700" fill="#f8fafc">12:20:00</text>
+
+    <rect x="174" y="74" width="162" height="64" rx="12" fill="#070d1c" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="188" y="96" font-family="Consolas, monospace" font-size="10" fill="#64748b">MODE</text>
+    <text x="188" y="119" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#10b981">AUTO + COPY</text>
+  </g>
+
+  <!-- Sanitized Verification Gates (NO SECRET LOGIC!) -->
+  <text x="900" y="422" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#64748b" letter-spacing="1.2">INSTITUTIONAL VERIFICATION GATES</text>
+
+  <rect x="900" y="436" width="336" height="40" rx="10" fill="#070d1c" stroke="#10b981" stroke-opacity="0.28"/>
+  <text x="916" y="461" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#e2e8f0">✓  Proprietary ADX M5 Model Confirmed</text>
+
+  <rect x="900" y="484" width="336" height="40" rx="10" fill="#070d1c" stroke="#22d3ee" stroke-opacity="0.28"/>
+  <text x="916" y="509" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#e2e8f0">✓  Payout &amp; Market Condition Filter Passed</text>
+
+  <rect x="900" y="532" width="336" height="40" rx="10" fill="#070d1c" stroke="#a855f7" stroke-opacity="0.28"/>
+  <text x="916" y="557" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#e2e8f0">✓  Broker-Confirmed Candle Re-Checked</text>
+
+  <!-- Copy Signal Button -->
+  <rect x="900" y="592" width="336" height="42" rx="12" fill="#22d3ee" fill-opacity="0.16" stroke="#22d3ee" stroke-opacity="0.6"/>
+  <text x="1068" y="618" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#22d3ee">📋 Copy Signal for Manual Entry</text>
+
+  <!-- Security Footnote -->
+  <text x="1068" y="666" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#64748b">🔒 Hardware-Bound License · Zero Strategy Leakage</text>
+  <text x="1068" y="684" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#94a3b8">Illustrative UI Preview · CB Traders BD</text>
+</svg>
