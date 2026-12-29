@@ -1,0 +1,40 @@
+# ==============================================================================
+# CB Traders BD — ADX M5 Distributed Engine Topology Specification
+# ==============================================================================
+version: "2.4"
+engine_id: "cbtradersbd-adx-m5-autonomous"
+
+schedule:
+  timeframe: "M5"
+  epoch_seconds: 300
+  clock_sync: "monotonic_half_rtt"
+  concurrency_policy: "single_active_signal"
+  market_universe:
+    - "quotex_otc_forex"
+    - "quotex_live_forex"
+  excluded_classes:
+    - "crypto"
+    - "commodities"
+    - "equities"
+
+security:
+  strategy_isolation: "server_vault_only"
+  client_logic_exposure: false
+  license_model: "one_key_one_bound_device"
+  auto_trade_pairing: "single_use_8char_code"
+  webhook_signing: "hmac_sha256_timestamped"
+
+channels:
+  dedicated_quotex_server:
+    enabled: true
+    always_on_247: true
+    offline_device_continuity: true
+    browser_session_maintenance: "automated"
+    fair_price_late_entry_guard: true
+  liquid_glass_terminal:
+    enabled: true
+    modes: ["auto_control", "manual_signal_copy", "live_journal", "verified_stats"]
+  signal_api_v1:
+    enabled: true
+    transports: ["REST", "SSE", "HTTPS_WEBHOOK"]
+    auth_header: "X-API-KEY"

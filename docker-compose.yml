@@ -1,0 +1,18 @@
+services:
+  adx-signal-router:
+    build: .
+    container_name: cbtradersbd-adx-m5-router
+    restart: unless-stopped
+    env_file:
+      - .env
+    command: ["python", "examples/stream_signal_router.py"]
+
+  adx-webhook-ingress:
+    build: .
+    container_name: cbtradersbd-adx-m5-ingress
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "8080:8080"
+    command: ["uvicorn", "examples.webhook_ingress_node:app", "--host", "0.0.0.0", "--port", "8080"]

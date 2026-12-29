@@ -1,0 +1,64 @@
+syntax = "proto3";
+
+package cbtradersbd.adx.m5.v2;
+
+// CB Traders BD — ADX M5 Autonomous Engine Wire Contract
+// Public interface definition for telemetry, epoch sync, and signed signal envelopes.
+// Note: Proprietary strategy evaluation remains strictly server-side inside the Core Vault.
+
+enum MarketScope {
+  MARKET_SCOPE_UNSPECIFIED = 0;
+  MARKET_SCOPE_OTC = 1;
+  MARKET_SCOPE_LIVE_FOREX = 2;
+}
+
+enum SignalDirection {
+  SIGNAL_DIRECTION_UNSPECIFIED = 0;
+  SIGNAL_DIRECTION_CALL = 1;
+  SIGNAL_DIRECTION_PUT = 2;
+}
+
+enum ExecutionChannel {
+  EXECUTION_CHANNEL_UNSPECIFIED = 0;
+  EXECUTION_CHANNEL_DEDICATED_QUOTEX_SERVER = 1;
+  EXECUTION_CHANNEL_MANUAL_TERMINAL = 2;
+  EXECUTION_CHANNEL_SIGNAL_API_V1 = 3;
+}
+
+message DeviceAttestation {
+  string node_id = 1;
+  string fingerprint_sha256 = 2;
+  int64 issued_unix_ms = 3;
+  string browser_signature = 4;
+}
+
+message RiskGuardPolicy {
+  double stop_loss_usd = 1;
+  double profit_target_usd = 2;
+  uint32 max_losing_streak = 3;
+  uint32 min_payout_pct = 4;
+  uint32 late_entry_guard_seconds = 5;
+  string recovery_tier = 6; // off | gentle | moderate | aggressive
+}
+
+message M5SignalEnvelope {
+  string signal_id = 1;
+  MarketScope market = 2;
+  string pair_label = 3;
+  string broker_symbol = 4;
+  SignalDirection direction = 5;
+  uint32 expiry_seconds = 6; // Strictly 300s (M5)
+  int64 entry_unix = 7;
+  uint32 payout_pct = 8;
+  repeated int64 recovery_step_unix = 9;
+  string hmac_sha256_digest = 10;
+}
+
+message DedicatedNodeHeartbeat {
+  string node_id = 1;
+  string fsm_state = 2;
+  double session_pnl = 3;
+  uint32 wins = 4;
+  uint32 losses = 5;
+  int64 server_clock_ms = 6;
+}

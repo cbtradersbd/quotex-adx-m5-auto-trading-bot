@@ -1,0 +1,30 @@
+{
+  "schema": "cbtradersbd.adx.guard.v2",
+  "timeframe": "M5 (300s)",
+  "dedicated_quotex_server": {
+    "continuous_247_execution": true,
+    "runs_while_pc_phone_offline": true,
+    "auto_session_maintenance": true,
+    "late_entry_fair_price_guard_options_sec": [20, 30, 45]
+  },
+  "operator_presets": {
+    "safe": {
+      "label": "Safe",
+      "mtg_mode": "Off",
+      "loss_recovery": "Off",
+      "risk_profile": "Capital Preservation"
+    },
+    "balanced": {
+      "label": "Balanced",
+      "mtg_mode": "MTG-1",
+      "loss_recovery": "Off",
+      "risk_profile": "Daily Autonomous Execution"
+    },
+    "recovery": {
+      "label": "Recovery",
+      "mtg_mode": "MTG-1",
+      "loss_recovery": "Server-Managed Adaptive Recovery",
+      "risk_profile": "Systematic Drawdown Recovery"
+    }
+  }
+}

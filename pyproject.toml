@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cbtradersbd-adx-m5-core"
+version = "2.4.0"
+description = "Enterprise ADX M5 Autonomous Trading Engine Protocol & Signal API v1 Client Suite"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.32.0",
+    "python-dotenv>=1.0.1",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
